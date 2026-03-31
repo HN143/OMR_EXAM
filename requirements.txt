@@ -1,0 +1,21 @@
+# Python requirements for OMR_EXAM
+# - This repo mostly targets notebooks (Jupyter/Colab).
+# - For PyTorch on Windows, you may need to install a CUDA-enabled wheel separately
+#   depending on your GPU/driver. Leave `torch` unpinned so pip resolves the right wheel.
+
+numpy
+pandas
+opencv-python
+torch
+torchvision
+ultralytics
+scipy
+matplotlib
+seaborn
+Pillow
+PyYAML
+requests
+
+# Notebook UI
+jupyterlab
+
