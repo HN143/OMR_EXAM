@@ -389,7 +389,6 @@ All experimental datasets, pre-trained weights, and metadata are publicly availa
 **Authors**:
 - Le Duc Thuan
 - Nguyen Thi Hong Ngan
-- Nguyen Huy Hoang
 
 **Affiliation**: Faculty of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam
 
